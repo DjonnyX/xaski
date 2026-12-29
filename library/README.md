@@ -24,7 +24,7 @@ Note:
 
 Example of a component:
 
-```
+```ts
 import {
     input,
     output,
@@ -80,7 +80,7 @@ export class TestComponent extends ViewComponent {
 
 Example template:
 
-```
+```ts
 import {
     IViewComponent, IViewComponentOptions, ViewComponent, ViewComponentTemplate,
 } from "@xaski/components";
@@ -152,7 +152,7 @@ export class NestedComponentTemplate extends ViewComponentTemplate {
 
 Example of a modifier:
 
-```
+```ts
 import { IViewComponent, Modifier } from "@xaski/components";
 
 const formatName = (value: string) => {
@@ -176,7 +176,7 @@ export class TransformValueModifier extends Modifier {
 
 Example of a steroid:
 
-```
+```ts
 import { inject, output } from "@xaski/components";
 import { Steroid } from "@xaski/components/steroid";
 

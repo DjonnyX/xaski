@@ -6,29 +6,30 @@ export class PressSteroid extends Steroid {
 
     appConfig = inject(this, 'app-config');
 
-    private _mouseDownHandler = () => {
+    private _pointerDownHandler = () => {
         this.press.emit(true);
         console.log(this.appConfig);
     };
 
-    private _mouseLeaveHandler = () => {
+    private _pointerLeaveHandler = () => {
         this.press.emit(false);
     };
 
-    private _mouseUpHandler = () => {
+    private _pointerUpHandler = () => {
         this.press.emit(false);
     };
 
     initialize(): void {
-        this.component.nativeElement.addEventListener('mousedown', this._mouseDownHandler);
-        this.component.nativeElement.addEventListener('mouseleave', this._mouseLeaveHandler);
-        window.document.addEventListener('mouseup', this._mouseUpHandler);
+        this.component.nativeElement.style.cursor = 'pointer';
+        this.component.nativeElement.addEventListener('pointerdown', this._pointerDownHandler);
+        this.component.nativeElement.addEventListener('pointerleave', this._pointerLeaveHandler);
+        window.document.addEventListener('pointerup', this._pointerUpHandler);
     }
 
     dispose(deleteCache?: boolean): void {
-        this.component.nativeElement.removeEventListener('mousedown', this._mouseDownHandler);
-        this.component.nativeElement.removeEventListener('mouseleave', this._mouseLeaveHandler);
-        window.document.removeEventListener('mouseup', this._mouseUpHandler);
+        this.component.nativeElement.removeEventListener('pointerdown', this._pointerDownHandler);
+        this.component.nativeElement.removeEventListener('pointerleave', this._pointerLeaveHandler);
+        window.document.removeEventListener('pointerup', this._pointerUpHandler);
 
         super.dispose(deleteCache);
     }

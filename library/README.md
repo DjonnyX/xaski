@@ -2,7 +2,8 @@
 
 An experimental framework for building SPAs (Single-Page Applications).
 
-<img width="1033" height="205" alt="logo2-1" src="https://github.com/user-attachments/assets/5a707daa-4e80-4b57-a808-5a1db257eabf" />
+<img width="1033" height="205" alt="logo2-1" src="https://github.com/user-attachments/assets/151c7333-430d-459d-8043-81b3d5816b69" />
+
 
 The primary goal of this framework is to achieve maximum performance while conserving resources. If a component is marked as "cacheable," it is added to a reuse pool upon removal, and its state is reset. When a new instance of that component is required, the framework retrieves an existing, reset instance from the cache—saving the resources typically spent on instantiation and reducing the workload on the garbage collector.
 

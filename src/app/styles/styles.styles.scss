@@ -1,0 +1,17 @@
+dynamic-styles {
+    display: block;
+    background: #3b4668;
+    color: rgb(255, 255, 255);
+    padding: 4px;
+
+    .dynamic-styles,
+    .dynamic-classes {
+        display: block;
+    }
+
+    .dynamic-classes {
+        &.even {
+            background: rgb(37, 119, 16);
+        }
+    }
+}

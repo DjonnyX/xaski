@@ -1,0 +1,26 @@
+{
+    "compilerOptions": {
+        "outDir": "./dist/",
+        "baseUrl": "./src",
+        "sourceMap": true,
+        "noImplicitAny": true,
+        "module": "es2015",
+        "target": "es2015",
+        "allowJs": true,
+        "moduleResolution": "bundler",
+        "paths": {
+            "@xaski/*": [
+                "../library/src/*"
+            ],
+            "app/*": [
+                "app/*"
+            ]
+        }
+    },
+    "exclude": [
+        "scripts/*",
+        "packager/*",
+        "**/webpack*.js",
+        "**/jest*.js"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "xaski",
+  "version": "0.0.1",
+  "description": "Xaski",
+  "author": {
+    "name": "Evgenii Alexandrovich Grebennikov",
+    "email": "djonnyx@gmail.com"
+  },
+  "license": "Copyright (c) 2025 Evgenii Alexandrovich Grebennikov (djonnyx@gmail.com tg: http://t.me/djonnyx). Only for personal (Evgenii Alexandrovich Grebennikov djonnyx@gmail.com tg: http://t.me/djonnyx) use. All rights reserved.",
+  "scripts": {
+    "start": "npm run serve",
+    "build": "npx webpack",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "clean-webpack-plugin": "^4.0.0",
+    "copy-webpack-plugin": "^13.0.1",
+    "jest": "^30.0.5",
+    "ts-jest": "^29.4.1",
+    "ts-loader": "^9.5.2",
+    "typescript": "^5.9.2",
+    "webpack-cli": "^6.0.1"
+  }
+}
